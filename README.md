@@ -24,8 +24,8 @@ Run each program in Google Colab. Replace each blank with the output you observe
 
 ## Learning reflection
 
-- One input I changed and what happened — ___
-- One topic I want to practise — ___
+- One input I changed and what happened — __I changed the input from 7 to 8, and the output changed from Odd to Even._
+- One topic I want to practise — __Nested loops and conditional statements._
 
 ## Week 2 plan
 

@@ -19,8 +19,8 @@ Run each program in Google Colab. Replace each blank with the output you observe
 | Even or odd | __odd_ | __ Independent_ |
 | Positive, negative or zero | _negative__ | _ Independent__ |
 | Numbers from 1 to 5 | 1,2,3,4,5___ | _ Independent__ |
-| Multiplication table | _2 to 20in multipules of 2__ | _ Independent__ |
-| Star triangle | __1st rows of stars_ | __ Independent_ |
+| Multiplication table | _2 to 20 in multipules of 2__ | _ Independent__ |
+| Star triangle | __5 rows of stars_ | __ Independent_ |
 
 ## Learning reflection
 

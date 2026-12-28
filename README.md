@@ -16,11 +16,11 @@ Run each program in Google Colab. Replace each blank with the output you observe
 
 | Program | Observed output | Independent or with help |
 |---|---|---|
-| Even or odd | ___ | ___ |
-| Positive, negative or zero | ___ | ___ |
-| Numbers from 1 to 5 | ___ | ___ |
-| Multiplication table | ___ | ___ |
-| Star triangle | ___ | ___ |
+| Even or odd | __odd_ | __ Independent_ |
+| Positive, negative or zero | _negative__ | _ Independent__ |
+| Numbers from 1 to 5 | 1,2,3,4,5___ | _ Independent__ |
+| Multiplication table | _2 to 20in multipules of 2__ | _ Independent__ |
+| Star triangle | __1st rows of stars_ | __ Independent_ |
 
 ## Learning reflection
 
